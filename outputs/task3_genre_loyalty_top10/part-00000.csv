@@ -1,0 +1,11 @@
+user_id,genre_loyalty_score,total_listens,top_genre_listens
+user_39,80.0,5,4
+user_75,75.0,4,3
+user_28,66.67,6,4
+user_30,66.67,6,4
+user_68,62.5,8,5
+user_33,60.0,5,3
+user_96,60.0,5,3
+user_52,55.56,9,5
+user_81,54.55,11,6
+user_16,50.0,8,4
